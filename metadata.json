@@ -1,0 +1,5 @@
+{
+  "name": "Medium Clone",
+  "description": "A modern blog platform with an admin dashboard, authentication, and full CRUD functionality.",
+  "requestFramePermissions": []
+}

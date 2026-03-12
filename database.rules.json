@@ -1,0 +1,41 @@
+{
+  "rules": {
+    "users": {
+       ".read": true,
+       "$uid": {
+         ".write": "$uid === auth.uid || root.child('users').child(auth.uid).child('role').val() === 'admin'"
+       }
+    },
+    "posts": {
+      ".read": true,
+      ".indexOn": ["authorId", "slug", "publishedAt", "createdAt", "status"],
+      "$postId": {
+        ".write": "auth != null",
+        "likesCount": { ".write": "auth != null" },
+        "commentsCount": { ".write": "auth != null" },
+        "views": { ".write": true }
+      }
+    },
+    "unique_views": {
+      "$postId": {
+        ".read": true,
+        "$userId": {
+          ".write": "auth != null && auth.uid == $userId"
+        }
+      }
+    },
+    "comments": {
+      ".read": true,
+      ".indexOn": ["postId"],
+      "$commentId": {
+        ".write": "auth != null"
+      }
+    },
+    "likes": {
+      ".read": true,
+      "$likeId": {
+        ".write": "auth != null"
+      }
+    }
+  }
+}

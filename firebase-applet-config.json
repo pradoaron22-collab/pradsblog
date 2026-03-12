@@ -1,0 +1,10 @@
+{
+  "projectId": "pradsblog",
+  "appId": "1:1007130955295:web:21ff4fa20a583b0b2d4f2a",
+  "apiKey": "AIzaSyANxM9dGqB-APl1TiIo7cX2bHjogEvVB0s",
+  "authDomain": "pradsblog.firebaseapp.com",
+  "databaseURL": "https://pradsblog-default-rtdb.asia-southeast1.firebasedatabase.app",
+  "storageBucket": "pradsblog.firebasestorage.app",
+  "messagingSenderId": "1007130955295",
+  "measurementId": "G-1RHJGSC0H3"
+}
